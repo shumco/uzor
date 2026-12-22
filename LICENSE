@@ -1,0 +1,19 @@
+Uzor licensing
+
+Unless a file has an explicit license notice, the following terms apply
+to original contributions in this repository.
+
+  apps/desktop/   Mozilla Public License 2.0 (MPL-2.0)
+                  Full text in apps/desktop/LICENSE
+
+  packages/       Apache License, Version 2.0 (Apache-2.0)
+  examples/       Full text in packages/LICENSE
+
+  Documentation, tooling and all other original files outside these
+  directories are also under Apache-2.0, except for brand artwork.
+
+Brand artwork, including SHUM and Uzor logos, is excluded from these
+grants unless explicitly licensed separately. No trademark rights are
+granted by this notice.
+
+Third-party material remains subject to its own license and notices.
